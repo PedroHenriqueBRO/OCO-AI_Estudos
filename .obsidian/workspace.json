@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "9850cb272c0a8494",
+    "type": "split",
+    "children": [
+      {
+        "id": "44227dc6c10b3a2d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "df8cbdf968120749",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "99d4b7885f452f73",
+    "type": "split",
+    "children": [
+      {
+        "id": "91e41ba5987a3892",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c098d6eff5b483e7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "399028acdd8d936c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#AI",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "0e682d5dc1e8efc9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "138a68eed3cff5e1",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa3ad6209f31f497",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2df5fa0291e261c3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "25ba75e134038c5c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "52a960c2dcc784a0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "0aae52d03f2597d2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "485799657c2a8b7f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      },
+      {
+        "id": "9230091bdec93faf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a259e68b585de429",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "graph:Abrir visualização em gráfico": false
+    }
+  },
+  "active": "df8cbdf968120749",
+  "lastOpenFiles": [
+    "Mod-2/Sem título.md",
+    "Mod-2/2.6 STRIDE GPT Modelagem avançada de ameaças usando IA.md",
+    "Stride-GPT/Como instalar.md",
+    "Stride-GPT",
+    "Mod-2/2.5 Ingestão de CTI e modelagem de ameaças.md",
+    "venv/Como criar.md",
+    "venv",
+    "Mod-2/2.4 Extraçao MITRE TTP baseada em IA.md",
+    "Mod-2/2.3 Entradas para modelagem baseada em IA.md",
+    "Mod-2/2.1 Modelagem de ameaças orientadas por IA e planejamento de ataques.md",
+    "Mod-2/2.2 Fluxo de trabalho de modelagem de ameaças de IA.md",
+    "Mod-1/1.7 Config do lab para cloud llm.md",
+    "Mod-2",
+    "Mod-1/1.6 Considerações da OPSEC com IA.md",
+    "Mod-1/1.5 Cloud vs LLM's locais.md",
+    "Mod-1/1.4 HITL vs HOTL.md",
+    "2026-11-16.md",
+    "Mod-1/1.3 IA dentro da cyber kill chain.md",
+    "Imagens",
+    "Imagens/Pasted image 20261116131531.png",
+    "Mod-1/1.2 IA como multiplicador de força.md",
+    "Mod-1/1.1 Fundações ofensivas de IA.md",
+    "templates/OCO-AI.md",
+    "templates",
+    "Bem-vindo.md",
+    "Mod-1"
+  ]
+}
