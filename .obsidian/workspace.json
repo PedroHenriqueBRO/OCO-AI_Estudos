@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "44227dc6c10b3a2d",
+        "id": "b4e8a750bafd7331",
         "type": "tabs",
         "children": [
           {
-            "id": "df8cbdf968120749",
+            "id": "19e1c6a52f42c423",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Mod-3/Mythic/Mythic.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Mythic"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Mod-3/Mythic/Mythic.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -196,12 +201,19 @@
       "graph:Abrir visualização em gráfico": false
     }
   },
-  "active": "df8cbdf968120749",
+  "active": "19e1c6a52f42c423",
   "lastOpenFiles": [
+    "Mod-3/3.4 Conceitos de ferramentas agenticas.md",
+    "Mod-3/Mythic/Mythic.md",
+    "Mod-3/Mythic",
+    "Mod-3/3.3 Sistemas de arquivos MCP.md",
+    "Mod-3/3.2 Arquitetura MCP para Red Team.md",
+    "Mod-3/3.1 Introdução ao infra assistido por IA e MCP.md",
+    "Mod-3",
     "Mod-2/Sem título.md",
     "Mod-2/2.6 STRIDE GPT Modelagem avançada de ameaças usando IA.md",
-    "Stride-GPT/Como instalar.md",
-    "Stride-GPT",
+    "Mod-2/Stride-GPT/Como instalar.md",
+    "Mod-2/Stride-GPT",
     "Mod-2/2.5 Ingestão de CTI e modelagem de ameaças.md",
     "venv/Como criar.md",
     "venv",
