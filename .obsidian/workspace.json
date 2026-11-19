@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "de3e1dd31281734b",
+        "id": "0ccd9945b2bc027a",
         "type": "tabs",
         "children": [
           {
-            "id": "a47c33e3666c5d27",
+            "id": "e73792f11ada3f17",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Mod-5/5.6 Pipeline de reconhecimento autônomo.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "5.6 Pipeline de reconhecimento autônomo"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Mod-5/5.6 Pipeline de reconhecimento autônomo.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -196,8 +201,15 @@
       "graph:Abrir visualização em gráfico": false
     }
   },
-  "active": "a47c33e3666c5d27",
+  "active": "c098d6eff5b483e7",
   "lastOpenFiles": [
+    "Imagens/Pasted image 20261119132842.png",
+    "Mod-5/5.5 Teoria da Auto Recon.md",
+    "Mod-5/5.6 Pipeline de reconhecimento autônomo.md",
+    "Mod-5/5.3 Teoria de Req e Res.md",
+    "Sem título.md",
+    "Mod-5/5.1 Teoria do reconhecimento da web.md",
+    "Mod-5",
     "env.md",
     "Mod-4/4.9 Agente de reconhecimento autônomo.md",
     "Imagens/Pasted image 20261118220423.png",
@@ -230,15 +242,9 @@
     "Mod-2/2.5 Ingestão de CTI e modelagem de ameaças.md",
     "venv/Como criar.md",
     "venv",
-    "Mod-2/2.4 Extraçao MITRE TTP baseada em IA.md",
-    "Mod-2/2.3 Entradas para modelagem baseada em IA.md",
-    "Mod-2/2.1 Modelagem de ameaças orientadas por IA e planejamento de ataques.md",
-    "Mod-2/2.2 Fluxo de trabalho de modelagem de ameaças de IA.md",
-    "Mod-1/1.7 Config do lab para cloud llm.md",
     "Mod-2",
     "Imagens",
     "Imagens/Pasted image 20261116131531.png",
-    "templates",
-    "Mod-1"
+    "templates"
   ]
 }
