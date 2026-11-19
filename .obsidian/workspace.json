@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b4e8a750bafd7331",
+        "id": "de3e1dd31281734b",
         "type": "tabs",
         "children": [
           {
-            "id": "19e1c6a52f42c423",
+            "id": "a47c33e3666c5d27",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mod-3/Mythic/Mythic.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Mythic"
+              "title": "Nova aba"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Mod-3/Mythic/Mythic.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,10 +196,28 @@
       "graph:Abrir visualização em gráfico": false
     }
   },
-  "active": "19e1c6a52f42c423",
+  "active": "a47c33e3666c5d27",
   "lastOpenFiles": [
-    "Mod-3/3.4 Conceitos de ferramentas agenticas.md",
+    "env.md",
+    "Mod-4/4.9 Agente de reconhecimento autônomo.md",
+    "Imagens/Pasted image 20261118220423.png",
+    "Mod-4/4.8 Pipeline de reconhecimento de rede orientado por IA.md",
+    "Imagens/Pasted image 20261118215347.png",
+    "Mod-4/4.7 Papel da IA no recon.md",
+    "Mod-4/4.6 Aipship Pipeline de shipping orientada por IA.md",
+    "Mod-4/4.4 Pipeline de OSINT orientado por IA.md",
+    "Mod-4/4.5 Introdução as operações de phishing com IA.md",
+    "Pasted image 20261118213129.png",
+    "Imagens/Pasted image 20261118212632.png",
+    "Mod-4/4.1 Introdução ao reconhecimento melhorado por IA & n8n.md",
+    "Mod-4/4.3 Papel da IA no OSINT.md",
     "Mod-3/Mythic/Mythic.md",
+    "Imagens/Pasted image 20261118204034.png",
+    "Mod-4/N8n/N8n.md",
+    "Imagens/Pasted image 20261118195940.png",
+    "Mod-4/N8n",
+    "Mod-4",
+    "Mod-3/3.4 Conceitos de ferramentas agenticas.md",
     "Mod-3/Mythic",
     "Mod-3/3.3 Sistemas de arquivos MCP.md",
     "Mod-3/3.2 Arquitetura MCP para Red Team.md",
@@ -223,18 +236,9 @@
     "Mod-2/2.2 Fluxo de trabalho de modelagem de ameaças de IA.md",
     "Mod-1/1.7 Config do lab para cloud llm.md",
     "Mod-2",
-    "Mod-1/1.6 Considerações da OPSEC com IA.md",
-    "Mod-1/1.5 Cloud vs LLM's locais.md",
-    "Mod-1/1.4 HITL vs HOTL.md",
-    "2026-11-16.md",
-    "Mod-1/1.3 IA dentro da cyber kill chain.md",
     "Imagens",
     "Imagens/Pasted image 20261116131531.png",
-    "Mod-1/1.2 IA como multiplicador de força.md",
-    "Mod-1/1.1 Fundações ofensivas de IA.md",
-    "templates/OCO-AI.md",
     "templates",
-    "Bem-vindo.md",
     "Mod-1"
   ]
 }
