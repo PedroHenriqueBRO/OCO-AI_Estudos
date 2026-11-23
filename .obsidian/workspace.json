@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "a6a46d49ece1c635",
+        "id": "8f3681f7ccee76ea",
         "type": "tabs",
         "children": [
           {
-            "id": "ab937be314d0f529",
+            "id": "9cde135c8b5ecc95",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Mod-7/7.2 Enumeração do AD usando IA.md",
-                "mode": "source",
-                "source": false
+                "file": "Imagens/Pasted image 20261122102316.png"
               },
-              "icon": "lucide-file",
-              "title": "7.2 Enumeração do AD usando IA"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261122102316"
             }
           }
         ]
@@ -99,7 +97,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Mod-7/7.2 Enumeração do AD usando IA.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,52 +198,53 @@
       "graph:Abrir visualização em gráfico": false
     }
   },
-  "active": "ab937be314d0f529",
+  "active": "c098d6eff5b483e7",
   "lastOpenFiles": [
-    "Mod-7/7.1 Papel da IA na escalação de privilégio.md",
+    "Imagens/Pasted image 20261122102316.png",
+    "Imagens/Pasted image 20261119132842.png",
+    "Imagens/Pasted image 20261118220423.png",
+    "Imagens/Pasted image 20261118215347.png",
+    "Imagens/Pasted image 20261118212632.png",
+    "Imagens/Pasted image 20261116131531.png",
+    "Imagens/Pasted image 20261118195940.png",
+    "Imagens/Pasted image 20261123152216.png",
+    "Imagens/Pasted image 20261123151939.png",
+    "OCO-IA Lab/Relatorio Exame.md",
+    "OCO-IA Lab/Bee Machine.pdf",
+    "Sem título.md",
+    "imagens exame/Pasted image 20261123155054.png",
+    "imagens exame/Pasted image 20261123152809.png",
+    "templates/OCO-AI.md",
+    "env.md",
+    "fotos/Sem título.md",
+    "imagens exame",
+    "fotos",
+    "OCO-IA Lab/Bee Machine.md",
     "Mod-7/7.2 Enumeração do AD usando IA.md",
+    "OCO-IA Lab",
+    "Mod-7/7.1 Papel da IA na escalação de privilégio.md",
     "Mod-7/7.4 Red Teaming em ambientes AD orientado por IA.md",
     "Mod-7",
-    "Imagens/Pasted image 20261122102316.png",
     "Mod-6/6.1 Engenharia reversa com IA.md",
     "Mod-6/6.2 Ghidra Arco MCP.md",
     "Mod-5/5.6 Pipeline de reconhecimento autônomo.md",
     "Mod-6",
-    "Imagens/Pasted image 20261119132842.png",
     "Mod-5/5.5 Teoria da Auto Recon.md",
     "Mod-5/5.3 Teoria de Req e Res.md",
-    "Sem título.md",
     "Mod-5/5.1 Teoria do reconhecimento da web.md",
     "Mod-5",
-    "env.md",
     "Mod-4/4.9 Agente de reconhecimento autônomo.md",
-    "Imagens/Pasted image 20261118220423.png",
     "Mod-4/4.8 Pipeline de reconhecimento de rede orientado por IA.md",
-    "Imagens/Pasted image 20261118215347.png",
     "Mod-4/4.7 Papel da IA no recon.md",
     "Mod-4/4.6 Aipship Pipeline de shipping orientada por IA.md",
     "Mod-4/4.4 Pipeline de OSINT orientado por IA.md",
     "Mod-4/4.5 Introdução as operações de phishing com IA.md",
-    "Pasted image 20261118213129.png",
-    "Imagens/Pasted image 20261118212632.png",
     "Mod-4/4.1 Introdução ao reconhecimento melhorado por IA & n8n.md",
     "Mod-4/4.3 Papel da IA no OSINT.md",
     "Mod-3/Mythic/Mythic.md",
-    "Imagens/Pasted image 20261118204034.png",
     "Mod-4/N8n/N8n.md",
-    "Imagens/Pasted image 20261118195940.png",
     "Mod-4/N8n",
     "Mod-4",
-    "Mod-3/3.4 Conceitos de ferramentas agenticas.md",
-    "Mod-3/Mythic",
-    "Mod-3/3.3 Sistemas de arquivos MCP.md",
-    "Mod-3/3.2 Arquitetura MCP para Red Team.md",
-    "Mod-3/3.1 Introdução ao infra assistido por IA e MCP.md",
-    "Mod-3",
-    "Mod-2/Sem título.md",
-    "Mod-2/Stride-GPT",
-    "venv",
-    "Mod-2",
-    "Imagens/Pasted image 20261116131531.png"
+    "Mod-3/Mythic"
   ]
 }
